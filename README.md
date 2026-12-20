@@ -8,6 +8,12 @@ The repository is configured for **GitHub Pages using Shinylive**. The exported
 app runs R and Shiny inside the visitor's browser through WebAssembly, so it does
 not require a continuously running Shiny server.
 
+## Open the app
+
+**[Launch the GAM Basis-Function Explorer](https://tiagoamarques.github.io/GAMbasisfunctions/)**
+
+The source code is available in this repository.
+
 ## Features
 
 - display 4–8 B-spline building blocks;
